@@ -2,7 +2,7 @@ import { describe, it, expect, beforeEach } from "vitest";
 import { env } from "cloudflare:test";
 import { resetDatabase } from "./reset-db";
 import { getEpisodeSyncState, updateEpisodeSyncData, insertNewEpisodes, getEpisodes, getEpisodeCount, savePodcasts, getPodcasts, getPodcastCount, saveBookmarks, getBookmarks, getPodcastsWithStats, getBookmarksWithEpisodes, updateEpisodePlayedAt, parseFilters } from "../src/db";
-import type { NewEpisode, EpisodeFilter } from "../src/db";
+import type { NewEpisode } from "../src/db";
 import type { PodcastListResponse, BookmarkListResponse } from "../src/types";
 
 function makeNewEpisode(overrides: Partial<NewEpisode> = {}): NewEpisode {

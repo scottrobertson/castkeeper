@@ -3,7 +3,7 @@ import type { Child } from "hono/jsx";
 
 export function Layout({ title, children }: { title: string; children: Child }) {
   return (
-    <html>
+    <html lang="en">
       <head>
         <meta charset="utf-8" />
         <meta name="viewport" content="width=device-width, initial-scale=1" />
@@ -19,7 +19,7 @@ export function Layout({ title, children }: { title: string; children: Child }) 
           <div class="max-w-4xl mx-auto px-3 sm:px-6 h-12 flex items-center justify-between">
             <div class="flex items-center gap-6">
               <a href="/episodes" class="text-[#fafafa] font-semibold text-sm hidden sm:inline no-underline">Castkeeper</a>
-              <a href="/episodes" class="sm:hidden"><svg class="w-5 h-5 text-[#fafafa] shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11l5 5v11a2 2 0 0 1-2 2z" /><polyline points="17 21 17 13 7 13 7 21" /><polyline points="7 3 7 8 15 8" /></svg></a>
+              <a href="/episodes" aria-label="Castkeeper" class="sm:hidden"><svg class="w-5 h-5 text-[#fafafa] shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11l5 5v11a2 2 0 0 1-2 2z" /><polyline points="17 21 17 13 7 13 7 21" /><polyline points="7 3 7 8 15 8" /></svg></a>
               <div class="flex gap-4">
                 <a href="/episodes" class="text-[13px] font-medium text-[#71717a] hover:text-[#fafafa] transition-colors duration-150">Episodes</a>
                 <a href="/podcasts" class="text-[13px] font-medium text-[#71717a] hover:text-[#fafafa] transition-colors duration-150">Podcasts</a>

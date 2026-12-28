@@ -1,9 +1,10 @@
 import { raw } from "hono/html";
+import type { Child } from "hono/jsx";
 import type { StoredEpisode } from "../schema";
 import type { EpisodeFilter } from "../db";
 import { calculateProgress, formatDuration, formatRelativeDate } from "../utils";
 
-export function Tooltip({ children, label }: { children: any; label: string }) {
+export function Tooltip({ children, label }: { children: Child; label: string }) {
   return (
     <div class="group/tip relative inline-block">
       {children}
@@ -88,7 +89,7 @@ export function DayHeading({ label }: { label: string }) {
 }
 
 export function GroupedEpisodes({ episodes, showPodcast = true }: { episodes: StoredEpisode[]; showPodcast?: boolean }) {
-  const elements: any[] = [];
+  const elements: Child[] = [];
   let currentDay = '';
 
   for (let i = 0; i < episodes.length; i++) {

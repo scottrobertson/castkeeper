@@ -1,6 +1,6 @@
 import { drizzle } from "drizzle-orm/d1";
 import type { BatchItem } from "drizzle-orm/batch";
-import { eq, and, count, desc, asc, inArray, isNull, isNotNull, sql } from "drizzle-orm";
+import { eq, and, count, desc, asc, inArray, isNull, sql } from "drizzle-orm";
 import { episodes, podcasts, bookmarks, backupProgress } from "./schema";
 import type { StoredEpisode, StoredPodcast, StoredBookmark } from "./schema";
 import type { PodcastListResponse, BookmarkListResponse } from "./types";

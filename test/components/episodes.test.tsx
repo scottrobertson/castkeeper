@@ -1,5 +1,6 @@
 import { describe, it, expect } from "vitest";
 import { EpisodesPage } from "../../src/components/EpisodesPage";
+import type { EpisodeFilter } from "../../src/db";
 import type { StoredEpisode } from "../../src/schema";
 
 function makeEpisode(overrides: Partial<StoredEpisode> = {}): StoredEpisode {
@@ -29,7 +30,7 @@ function makeEpisode(overrides: Partial<StoredEpisode> = {}): StoredEpisode {
   };
 }
 
-function render(episodes: StoredEpisode[], totalEpisodes: number, page: number, perPage: number, filters: any[] = []): string {
+function render(episodes: StoredEpisode[], totalEpisodes: number, page: number, perPage: number, filters: EpisodeFilter[] = []): string {
   return (<EpisodesPage episodes={episodes} totalEpisodes={totalEpisodes} page={page} perPage={perPage} filters={filters} />).toString();
 }
 

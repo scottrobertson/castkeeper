@@ -13,6 +13,7 @@ Castkeeper is a Cloudflare Worker that backs up Pocket Casts listening data (epi
 - `npm run test` — run all tests
 - `npx vitest run test/api.test.ts` — run a single test file
 - `npm run typecheck` — TypeScript type checking
+- `npm run lint` — Oxlint, configured in `.oxlintrc.json`
 - `npx wrangler d1 migrations create <name>` — create a new migration
 - `npx wrangler d1 migrations apply castkeeper --local` — apply migrations locally
 

@@ -144,7 +144,7 @@ app.get("/export", requireAuth, async (c) => {
 export default {
   fetch: app.fetch,
 
-  async scheduled(event: ScheduledEvent, env: Env, ctx: ExecutionContext): Promise<void> {
+  async scheduled(event: ScheduledEvent, env: Env): Promise<void> {
     if (!env.EMAIL || !env.PASS) {
       console.error("Scheduled backup failed: EMAIL and PASS environment variables are required");
       return;
